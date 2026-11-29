@@ -1,0 +1,157 @@
+{
+  "title": "知乎内容记录匿名快照",
+  "source_type": "本地后台采集文件的脱敏派生数据，未登录平台重新核验",
+  "capture_date": "2026-10-30",
+  "scope": "14条内容，不代表账号全部文章，不包含历史爆款；不同内容龄",
+  "transform": "保留时间与计数字段；删除题目、平台内容ID和链接，重新编号",
+  "original_sha256": "7793fdaa714a10f89cd2974314ed7020f9f7971f70074eac365665f7f4199287",
+  "rows": [
+    {
+      "sample_id": "Z01",
+      "published_at": "2026-10-29T14:42:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 24.27,
+      "reading": 17,
+      "likes": 0,
+      "favorites": 0,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z02",
+      "published_at": "2026-10-28T22:46:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 40.21,
+      "reading": 25,
+      "likes": 0,
+      "favorites": 0,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z03",
+      "published_at": "2026-10-28T18:41:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 44.29,
+      "reading": 11,
+      "likes": 0,
+      "favorites": 0,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z04",
+      "published_at": "2026-10-28T18:36:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 44.37,
+      "reading": 39,
+      "likes": 0,
+      "favorites": 1,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z05",
+      "published_at": "2026-10-28T18:31:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 44.46,
+      "reading": 40,
+      "likes": 1,
+      "favorites": 0,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z06",
+      "published_at": "2026-10-28T18:19:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 44.66,
+      "reading": 51,
+      "likes": 0,
+      "favorites": 0,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z07",
+      "published_at": "2026-10-27T17:54:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 69.07,
+      "reading": 59,
+      "likes": 0,
+      "favorites": 0,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z08",
+      "published_at": "2026-10-27T14:16:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 72.71,
+      "reading": 13,
+      "likes": 0,
+      "favorites": 0,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z09",
+      "published_at": "2026-10-26T18:40:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 92.31,
+      "reading": 107,
+      "likes": 0,
+      "favorites": 2,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z10",
+      "published_at": "2026-10-26T15:03:00+08:00",
+      "captured_at": "2026-10-30T06:58:25.589Z",
+      "age_hours": 95.92,
+      "reading": 43,
+      "likes": 1,
+      "favorites": 2,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z11",
+      "published_at": "2026-10-25T13:13:00+08:00",
+      "captured_at": "2026-10-30T06:59:09.947Z",
+      "age_hours": 121.77,
+      "reading": 80,
+      "likes": 0,
+      "favorites": 1,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z12",
+      "published_at": "2026-10-24T13:27:00+08:00",
+      "captured_at": "2026-10-30T06:59:09.947Z",
+      "age_hours": 145.54,
+      "reading": 22,
+      "likes": 1,
+      "favorites": 1,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z13",
+      "published_at": "2026-10-24T13:27:00+08:00",
+      "captured_at": "2026-10-30T06:59:09.947Z",
+      "age_hours": 145.54,
+      "reading": 21,
+      "likes": 2,
+      "favorites": 2,
+      "comments": 0
+    },
+    {
+      "sample_id": "Z14",
+      "published_at": "2026-10-23T22:35:00+08:00",
+      "captured_at": "2026-10-30T06:59:09.947Z",
+      "age_hours": 160.4,
+      "reading": 30,
+      "likes": 0,
+      "favorites": 0,
+      "comments": 0
+    }
+  ],
+  "totals": {
+    "reading": 558,
+    "comments": 0,
+    "favorites": 9,
+    "likes": 5,
+    "enjoys": 0
+  }
+}

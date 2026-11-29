@@ -1,0 +1,111 @@
+{
+  "received_on": "2026-11-28",
+  "captured_on": null,
+  "method": "目视转录本人提供的平台截图，原截图私人归档。",
+  "period": {
+    "start_month_reported": 5,
+    "start_year": null,
+    "active_months_approximate": 2,
+    "evidence": "本人2026-11-28补充",
+    "metric_scope": "累计至截图时点"
+  },
+  "account": {
+    "reading_display": "120.6万",
+    "reading_approximate": 1206000,
+    "published_count": 223,
+    "answers": 180,
+    "thoughts": 31,
+    "articles": 12,
+    "columns": 6,
+    "followers_total": 2397,
+    "received_upvotes_display": "1.1万",
+    "creator_level": "Lv8",
+    "creator_score": 152202
+  },
+  "answers": [
+    {
+      "id": "ZH01",
+      "title": "真的有床上被征服的女人吗？",
+      "published_display": "05-15 14:16",
+      "reading_display": "57万",
+      "reading_approximate": 570000,
+      "upvotes": 5484,
+      "comments": 456,
+      "source": "S23"
+    },
+    {
+      "id": "ZH02",
+      "title": "女生在性方面真正在意的是什么？",
+      "published_display": "05-13 14:02",
+      "reading_display": "12.4万",
+      "reading_approximate": 124000,
+      "upvotes": 1161,
+      "comments": 144,
+      "source": "S23"
+    },
+    {
+      "id": "ZH03",
+      "title": "人的欲望可以强烈到什么程度？",
+      "published_display": "05-13 19:53",
+      "reading_display": "10.9万",
+      "reading_approximate": 109000,
+      "upvotes": 805,
+      "comments": 81,
+      "source": "S23"
+    },
+    {
+      "id": "ZH04",
+      "title": "怎么去判断一个女生到底喜不喜欢你？",
+      "published_display": "04-22 16:26",
+      "reading_display": "7.6万",
+      "reading_approximate": 76000,
+      "upvotes": 384,
+      "comments": 55,
+      "source": "S23"
+    }
+  ],
+  "recent_interactions": {
+    "window": "近7日",
+    "upvotes": 7,
+    "likes": 0,
+    "comments": 1,
+    "source": "S24"
+  },
+  "creator_dimensions": {
+    "创作活跃度": 8398,
+    "社区成就分": 998,
+    "关注者亲密度": 75580,
+    "创作影响力": 40726,
+    "内容优质分": 19600,
+    "创作垂直度": 6900
+  },
+  "sources": [
+    {
+      "id": "S21",
+      "label": "知乎个人主页",
+      "sha256": "8741145e0ad59bb3964d8d9eb0d143e8d56179bbcf173c57ceecd4a48117d5f6"
+    },
+    {
+      "id": "S22",
+      "label": "知乎创作分明细",
+      "sha256": "164edc18a03e0184590c2a79fd0b30cd36d9064384c44129016515096db8b60e"
+    },
+    {
+      "id": "S23",
+      "label": "知乎内容管理与代表回答",
+      "sha256": "c90d50b377a3aa4a4b1114e2139d5c2c2e3252dda5ec5c6de203ba396c949e3c"
+    },
+    {
+      "id": "S24",
+      "label": "知乎数据中心累计概览",
+      "sha256": "999de3e5104b475dc054e0595813785fe4c1f6ae416e01f93582b2837004b47b"
+    }
+  ],
+  "notes": [
+    "120.6万与57万等为平台显示值，换算字段仅供近似计算。",
+    "6个专栏单列，180回答+31想法+12文章=223条发布内容。",
+    "数据中心趋势图选中发布数，最多近30天，与累计阅读和近7日互动的统计范围不同。",
+    "2026-11-28为收到资料日期，截图完整拍摄日期未显示。单篇发布日期只保留月日。",
+    "主页中的学校、年龄、位置、简介与会员信息未用于职业资历推断。"
+  ]
+}
